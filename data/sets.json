@@ -2,7 +2,7 @@
  "sets": [
   {
    "id": 24946,
-   "name": "Extra Booster: East Blue",
+   "name": "EB06: Extra Booster East Blue",
    "code": "EB06",
    "released": "2027-01-29"
   },
@@ -20,37 +20,37 @@
   },
   {
    "id": 24833,
-   "name": "The Dominance of God",
+   "name": "OP18: The Dominance of God",
    "code": "OP18",
    "released": "2026-11-20"
   },
   {
    "id": 24834,
-   "name": "The Dominance of God Release Event Cards",
+   "name": "OP18: The Dominance of God Release Event Cards",
    "code": "OP18 RE",
    "released": "2026-11-13"
   },
   {
    "id": 24820,
-   "name": "Extra Booster: One Piece Heroines Edition Vol. 2",
+   "name": "EB05: Extra Booster One Piece Heroines Edition Vol. 2",
    "code": "EB05",
    "released": "2026-10-30"
   },
   {
    "id": 24708,
-   "name": "Set Sail Deck Set",
+   "name": "SD01: Set Sail Deck Set",
    "code": "SD01",
    "released": "2026-09-18"
   },
   {
    "id": 24736,
-   "name": "The World's Strongest Warriors",
+   "name": "OP17: The World's Strongest Warriors",
    "code": "OP17",
    "released": "2026-08-28"
   },
   {
    "id": 24775,
-   "name": "The World's Strongest Warriors Release Event Cards",
+   "name": "OP17: The World's Strongest Warriors Release Event Cards",
    "code": "OP17 RE",
    "released": "2026-08-21"
   },
@@ -91,40 +91,46 @@
    "released": "2026-07-31"
   },
   {
+   "id": 24664,
+   "name": "OP16: The Time of Battle",
+   "code": "OP16",
+   "released": "2026-06-12"
+  },
+  {
    "id": 24678,
    "name": "ST-30: Starter Deck 30 EX Luffy & Ace",
    "code": "ST-30",
    "released": "2026-06-12"
   },
   {
-   "id": 24664,
-   "name": "The Time of Battle",
-   "code": "OP16",
-   "released": "2026-06-12"
-  },
-  {
    "id": 24677,
-   "name": "The Time of Battle Release Event Cards",
+   "name": "OP16: The Time of Battle Release Event Cards",
    "code": "OP16 RE",
    "released": "2026-06-05"
   },
   {
    "id": 24637,
-   "name": "Adventure on Kami's Island",
+   "name": "OP15-EB04: Adventure on Kami's Island",
    "code": "OP15-EB04",
    "released": "2026-04-03"
   },
   {
    "id": 24638,
-   "name": "Adventure on Kami's Island Release Event Cards",
+   "name": "OP15-EB04: Adventure on Kami's Island Release Event Cards",
    "code": "OP15 RE",
    "released": "2026-03-27"
   },
   {
    "id": 24545,
-   "name": "Extra Booster: One Piece Heroines Edition",
+   "name": "EB03: Extra Booster One Piece Heroines Edition",
    "code": "EB03",
    "released": "2026-02-20"
+  },
+  {
+   "id": 24537,
+   "name": "OP14-EB04: The Azure Sea's Seven",
+   "code": "OP14-EB04",
+   "released": "2026-01-16"
   },
   {
    "id": 24575,
@@ -133,39 +139,33 @@
    "released": "2026-01-16"
   },
   {
-   "id": 24537,
-   "name": "The Azure Sea's Seven",
-   "code": "OP14-EB04",
-   "released": "2026-01-16"
-  },
-  {
    "id": 24579,
-   "name": "The Azure Sea's Seven Release Event Cards",
+   "name": "OP14-EB04: The Azure Sea's Seven Release Event Cards",
    "code": "OP14 RE",
    "released": "2026-01-09"
   },
   {
    "id": 24303,
-   "name": "Carrying On His Will",
+   "name": "OP13: Carrying On His Will",
    "code": "OP13",
    "released": "2025-11-07"
   },
   {
    "id": 24498,
-   "name": "Carrying On His Will: 3rd Anniversary Tournament Cards",
+   "name": "OP13: Carrying On His Will Release Event Cards (3rd Anniversary Tournament)",
    "code": "OP13 ANN",
    "released": "2025-10-31"
   },
   {
    "id": 24306,
-   "name": "Learn Together Deck Set",
-   "code": "LT-01",
+   "name": "LT01: Learn Together Deck Set",
+   "code": "LT01",
    "released": "2025-10-03"
   },
   {
    "id": 24305,
-   "name": "Premium Booster -The Best- Vol. 2",
-   "code": "PRB-02",
+   "name": "PRB02: Premium Booster -The Best- Vol. 2",
+   "code": "PRB02",
    "released": "2025-10-03"
   },
   {
@@ -176,19 +176,19 @@
   },
   {
    "id": 24302,
-   "name": "Legacy of the Master",
+   "name": "OP12: Legacy of the Master",
    "code": "OP12",
    "released": "2025-08-22"
   },
   {
    "id": 24406,
-   "name": "Legacy of the Master Release Event Cards",
+   "name": "OP12: Legacy of the Master Release Event Cards",
    "code": "OP12 RE",
    "released": "2025-08-15"
   },
   {
    "id": 24241,
-   "name": "A Fist of Divine Speed",
+   "name": "OP11: A Fist of Divine Speed",
    "code": "OP11",
    "released": "2025-06-06"
   },
@@ -230,25 +230,25 @@
   },
   {
    "id": 24242,
-   "name": "A Fist of Divine Speed Release Event Cards",
+   "name": "OP11: A Fist of Divine Speed Release Event Cards",
    "code": "OP11 RE",
    "released": "2025-05-30"
   },
   {
    "id": 23834,
-   "name": "Extra Booster: Anime 25th Collection",
+   "name": "EB02: Extra Booster Anime 25th Collection",
    "code": "EB02",
    "released": "2025-05-09"
   },
   {
    "id": 23766,
-   "name": "Royal Blood",
+   "name": "OP10: Royal Blood",
    "code": "OP10",
    "released": "2025-03-21"
   },
   {
    "id": 24068,
-   "name": "Royal Blood Release Event Cards",
+   "name": "OP10: Royal Blood Release Event Cards",
    "code": "OP10 RE",
    "released": "2025-03-14"
   },
@@ -260,13 +260,13 @@
   },
   {
    "id": 23589,
-   "name": "Emperors in the New World",
+   "name": "OP09: Emperors in the New World",
    "code": "OP09",
    "released": "2024-12-13"
   },
   {
    "id": 23590,
-   "name": "Emperors in the New World: 2nd Anniversary Tournament Cards",
+   "name": "OP09: Emperors in the New World Release Event Cards (2nd Anniversary Tournament)",
    "code": "OP09 ANN",
    "released": "2024-12-06"
   },
@@ -284,8 +284,8 @@
   },
   {
    "id": 23496,
-   "name": "Premium Booster -The Best-",
-   "code": "PRB-01",
+   "name": "PRB01: Premium Booster -The Best-",
+   "code": "PRB01",
    "released": "2024-11-08"
   },
   {
@@ -326,13 +326,13 @@
   },
   {
    "id": 23462,
-   "name": "Two Legends",
+   "name": "OP08: Two Legends",
    "code": "OP08",
    "released": "2024-09-13"
   },
   {
    "id": 23737,
-   "name": "Two Legends Pre-Release Cards",
+   "name": "OP08: Two Legends Release Event Cards",
    "code": "OP08 PRE",
    "released": "2024-09-06"
   },
@@ -344,19 +344,19 @@
   },
   {
    "id": 23387,
-   "name": "500 Years in the Future",
+   "name": "OP07: 500 Years in the Future",
    "code": "OP07",
    "released": "2024-06-28"
   },
   {
    "id": 23512,
-   "name": "500 Years in the Future Pre-Release Cards",
+   "name": "OP07: 500 Years in the Future Release Event Cards",
    "code": "OP07 PRE",
    "released": "2024-06-21"
   },
   {
    "id": 23333,
-   "name": "Extra Booster: Memorial Collection",
+   "name": "EB01: Extra Booster Memorial Collection",
    "code": "EB01",
    "released": "2024-05-03"
   },
@@ -367,20 +367,20 @@
    "released": "2024-04-19"
   },
   {
+   "id": 23272,
+   "name": "OP06: Wings of the Captain",
+   "code": "OP06",
+   "released": "2024-03-15"
+  },
+  {
    "id": 23348,
    "name": "ST-12: Starter Deck 12 Zoro and Sanji",
    "code": "ST-12",
    "released": "2024-03-15"
   },
   {
-   "id": 23272,
-   "name": "Wings of the Captain",
-   "code": "OP06",
-   "released": "2024-03-15"
-  },
-  {
    "id": 23424,
-   "name": "Wings of the Captain Pre-Release Cards",
+   "name": "OP06: Wings of the Captain Release Event Cards",
    "code": "OP06 PRE",
    "released": "2024-03-08"
   },
@@ -392,13 +392,13 @@
   },
   {
    "id": 23213,
-   "name": "Awakening of the New Era",
+   "name": "OP05: Awakening of the New Era",
    "code": "OP05",
    "released": "2023-12-08"
   },
   {
    "id": 23368,
-   "name": "Awakening of the New Era: 1st Anniversary Tournament Cards",
+   "name": "OP05: Awakening of the New Era Release Event Cards (1st Anniversary Tournament)",
    "code": "OP05 ANN",
    "released": "2023-12-08"
   },
@@ -416,13 +416,13 @@
   },
   {
    "id": 23024,
-   "name": "Kingdoms of Intrigue",
+   "name": "OP04: Kingdoms of Intrigue",
    "code": "OP04",
    "released": "2023-09-22"
   },
   {
    "id": 23297,
-   "name": "Kingdoms of Intrigue Pre-Release Cards",
+   "name": "OP04: Kingdoms of Intrigue Release Event Cards",
    "code": "OP04 PRE",
    "released": "2023-09-15"
   },
@@ -440,13 +440,13 @@
   },
   {
    "id": 22890,
-   "name": "Pillars of Strength",
+   "name": "OP03: Pillars of Strength",
    "code": "OP03",
    "released": "2023-06-30"
   },
   {
    "id": 23232,
-   "name": "Pillars of Strength Pre-Release Cards",
+   "name": "OP03: Pillars of Strength Release Event Cards",
    "code": "OP03 PRE",
    "released": "2023-06-30"
   },
@@ -458,7 +458,7 @@
   },
   {
    "id": 17698,
-   "name": "Paramount War",
+   "name": "OP02: Paramount War",
    "code": "OP02",
    "released": "2023-03-10"
   },
@@ -470,7 +470,7 @@
   },
   {
    "id": 22934,
-   "name": "Paramount War Pre-Release Cards",
+   "name": "OP02: Paramount War Release Event Cards",
    "code": "OP02 PRE",
    "released": "2023-03-03"
   },
@@ -482,7 +482,7 @@
   },
   {
    "id": 3188,
-   "name": "Romance Dawn",
+   "name": "OP01: Romance Dawn",
    "code": "OP01",
    "released": "2022-12-02"
   },
