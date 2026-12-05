@@ -1,6 +1,18 @@
 {
  "sets": [
   {
+   "id": 24966,
+   "name": "OP19: Come In, World",
+   "code": "OP19",
+   "released": "2027-03-05"
+  },
+  {
+   "id": 24967,
+   "name": "OP19: Come In, World Release Event Cards",
+   "code": "OP19 RE",
+   "released": "2027-03-05"
+  },
+  {
    "id": 24946,
    "name": "EB06: Extra Booster East Blue",
    "code": "EB06",
